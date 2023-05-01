@@ -7,7 +7,7 @@ A la fin de ce premier sprint, il y a une seule salle décorée mais non défini
 
 ### Code
 Pour atteindre l'objectif, voici les étapes :
-- [ ] Implémentation des bullets avec gestion des collisions (disparition si collision)
+- [x] Implémentation des bullets avec gestion des collisions (disparition si collision)
 - [x] Implémentation des déplacements du joueur et gestion des collisions avec les murs
 - [ ] Gestion de la fin & début de partie
 - [ ] Implémentation du bouclier et de ses déplacements
