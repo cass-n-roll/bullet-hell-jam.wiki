@@ -9,9 +9,10 @@ A la fin de ce premier sprint, il y a une seule salle décorée mais non défini
 Pour atteindre l'objectif, voici les étapes :
 - [x] Implémentation des bullets avec gestion des collisions (disparition si collision)
 - [x] Implémentation des déplacements du joueur et gestion des collisions avec les murs
-- [ ] Gestion de la fin & début de partie
+- [x] Gestion de la fin de partie
+- [ ] Gestion du début de partie
 - [ ] Implémentation du bouclier et de ses déplacements
-- [ ] Implémentation du hit des bullets avec le joueur (rien de spécifique au bouclier pour le moment)
+- [x] Implémentation du hit des bullets avec le joueur (rien de spécifique au bouclier pour le moment)
 - [ ] Implémentation du pattern de tir rectiligne
 - [ ] Implémentation du pattern de tir en rotation & animation de l'énemi
 
