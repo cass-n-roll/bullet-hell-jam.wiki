@@ -11,7 +11,7 @@ Pour atteindre l'objectif, voici les étapes :
 - [x] Implémentation des déplacements du joueur et gestion des collisions avec les murs
 - [x] Gestion de la fin de partie
 - [ ] Gestion du début de partie
-- [ ] Implémentation du bouclier et de ses déplacements
+- [x] Implémentation du bouclier et de ses déplacements
 - [x] Implémentation du hit des bullets avec le joueur (rien de spécifique au bouclier pour le moment)
 - [ ] Implémentation du pattern de tir rectiligne
 - [ ] Implémentation du pattern de tir en rotation & animation de l'énemi
